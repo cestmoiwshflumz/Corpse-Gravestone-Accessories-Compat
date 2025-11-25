@@ -1,0 +1,13 @@
+{
+  "itemGroup.corpsegravestoneaccessoriescompat": "Example Mod Tab",
+  "block.corpsegravestoneaccessoriescompat.example_block": "Example Block",
+  "item.corpsegravestoneaccessoriescompat.example_item": "Example Item",
+
+  "corpsegravestoneaccessoriescompat.configuration.title": "Corpse-Gravestone-Accessories-Compat Configs",
+  "corpsegravestoneaccessoriescompat.configuration.section.corpsegravestoneaccessoriescompat.common.toml": "Corpse-Gravestone-Accessories-Compat Configs",
+  "corpsegravestoneaccessoriescompat.configuration.section.corpsegravestoneaccessoriescompat.common.toml.title": "Corpse-Gravestone-Accessories-Compat Configs",
+  "corpsegravestoneaccessoriescompat.configuration.items": "Item List",
+  "corpsegravestoneaccessoriescompat.configuration.logDirtBlock": "Log Dirt Block",
+  "corpsegravestoneaccessoriescompat.configuration.magicNumberIntroduction": "Magic Number Text",
+  "corpsegravestoneaccessoriescompat.configuration.magicNumber": "Magic Number"
+}
